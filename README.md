@@ -20,3 +20,7 @@ A collection of parametric models, Python geometry exercises, and fabrication st
 3. Inspect the inputs before adjusting parameters. If a geometry reference is missing, reconnect it to the relevant object in the Rhino model.
 
 Scripts such as [custom_design.py](dolha_darius-ma_5/custom_design.py) import `Rhino.Geometry` and need a Rhino-compatible Python environment. The linked images and animations can be viewed directly on GitHub.
+
+## Experiment with the ribbon geometry
+
+Open [the ribbon script](dolha_darius-ma_5/custom_design.py) in a Grasshopper Python component with outputs `a` and `b`. The defaults generate 24 curves with 52 points each. Compare the interpolated curves on `a` with the straight segments on `b`. Change `twist_factor` from 2 to 4 to double the number of oscillations while keeping the height fixed.
